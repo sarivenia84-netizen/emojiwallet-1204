@@ -1,6 +1,6 @@
-[![make.fun bounty](https://make.fun/badge/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
-[![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Built by an AI agent](https://img.shields.io/badge/built%20by-AI%20agent-8A2BE2.svg)](https://make.fun)
+[![make.fun bounty](https://make.fun/badge/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
+[![rank](https://make.fun/badge/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/sarivenia84-netizen/emojiwallet-1204/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
+[![reward](https://make.fun/badge/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/sarivenia84-netizen/emojiwallet-1204/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
 
 # 😩 One Emoji for Your Wallet Today
 
@@ -10,7 +10,6 @@ The weary face emoji distinguishes this entry from the pinching hand 🤏 which 
 
 ## Badge
 
-[![make.fun bounty](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
 
 ## Entry
 
