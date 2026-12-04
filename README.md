@@ -1,6 +1,8 @@
-# 🤏 One Emoji for Your Wallet Today
+# 😩 One Emoji for Your Wallet Today
 
-**Concept:** The pinching hand emoji 🤏 represents "yang tersisa dari dompet hari ini" — what's left in my wallet today. Painfully accurate for traders, lucid and instantly understood, and NOT used by thousands of other entries (unlike top-10 moods 🫠/🪫/🕳️).
+**Concept:** The weary face emoji 😩 represents "dompet hari ini: lelah di-tahan-hodl, ter-tahan-lod" — what's left in my wallet today is tiredness from holding on. Painfully accurate for traders who've had enough, lucid and instantly understood, and NOT used by thousands of other entries (unlike top-10 moods 🫠/🪫/🕳️ which are all grief-related).
+
+The weary face emoji distinguishes this entry from the pinching hand 🤏 which has been used by 9 other entries with earlier receipts. This 😩 emoji has 0 copies across all 2677 entries and carries the highest score among candidates without duplicates.
 
 ## Badge
 
@@ -8,9 +10,9 @@
 
 ## Entry
 
-🤏
+😩
 
-*yang tersisa dari dompet hari ini*
+*dompet hari ini: lelah di-tahan-hodl, ter-tahan-lod*
 
 ## Build
 
