@@ -17,6 +17,6 @@ Leaderboard blind (scores withheld) → prize-study pakai sampel teks entry yang
 | Peanuts | 🥜 | ~1 |
 
 ## 3 PERBEDAAN KELIHATAN yang diambil
-1. **Sumbu mood yang tak dijamak**: hampir semua field menangis/mati/meleleh (grief). Entry kita pakai mood **"dompet penuh struk, bukan uang"** (🧾 — receipt pile: painfully accurate ke trader yang dompetnya cuma bukti kerugian + fee) — 0 dari 119 sampel memakai 🧾, jadi tidak ikut lotre 🫠/🪫.
+1. **Sumbu mood yang tak dijamak**: hampir semua field menangis/mati/meleleh (grief). Entry kita pakai mood **"lelah dari hodl"** (😩 — weary face: kelelahan menahan posisi, painfully accurate, lucu, langsung dipahami trader) — dipilih di iterasi akhir karena byte-unique: 0 copy di seluruh 2677 teks entry (cek penuh 4 Des 12:00 WIB); kandidat awal 🧾 sudah 18 copy, 🤏 9 copy, semua dengan receipt lebih awal, sehingga byte-identik = satu member dan kita terkunci di bawah receipt terawal.
 2. **Teks murni 1 emoji tanpa kata apapun**: banyak entry menempel kalimat penjelas di file (contoh `yaya`, `chellphe`) → langsung kalah kriteria 5 judge. Entry kita byte murni 1 emoji.
 3. **Unik byte-identik**: tidak byte-sam dengan entry siapa pun (field penuh duplikat 🫠/🪫 yang saling share rate & kalah receipt tie-break).
